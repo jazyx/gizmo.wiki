@@ -4,15 +4,19 @@ Most games have no images or pronunciation
 
 * Pictures
 * Multiple examples
+* Explanation
+* Pronunciation
+
 * Daily streak
 * Points table
 * Unlock achievements
 * Unlock levels
 * New content every day
+* Sticker on calendar :)
+
 * Save favourites
-* Explanation
 * Search by keyword
 * Categories
-* Pronunciation
-* Sticker on calendar :)
-Proverbs, idioms, (phrasal verbs)
+* Proverbs, idioms, aphorisms (phrasal verbs)
+
+
