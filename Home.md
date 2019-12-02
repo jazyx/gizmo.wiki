@@ -33,6 +33,10 @@ This task is fairly simple: it requires the user to check for a pair of ideas th
 
 Here, the user must enter a correctly inflected version of the appropriate idiomatic phrase. The phrases can be identical to the ones already seen. If an answer is wrong, then the differences will be shown in red. When the answer is correct, the phrase will be played.
 
+## Revision
+
+You see a simple phrase, and 4 pictures which represent idioms. Choose the correct image, hear the idiom.
+
 ## Reproduction
 
-Same as recall, but the user must inflect the sentences (change of tense, person, number, ...)
+Same as Recall, but the user must inflect the sentences (change of tense, person, number, ...)
