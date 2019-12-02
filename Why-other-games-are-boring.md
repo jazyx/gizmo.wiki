@@ -6,14 +6,14 @@ Most games have no images or pronunciation
 * Multiple examples
 * Explanation
 * Pronunciation
-
+---
 * Daily streak
 * Points table
 * Unlock achievements
 * Unlock levels
 * New content every day
 * Sticker on calendar :)
-
+---
 * Save favourites
 * Search by keyword
 * Categories
