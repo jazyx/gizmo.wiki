@@ -4,14 +4,13 @@ We need an array of phrases to be chosen at random. The `level` and `easiness` c
 
 ```
 phrases = [ 
-  { "uid": <unique string>
+  { // DEFINITION
+    "uid": <unique string>
   , "literal": [ <image>, ... ]
   , "phrase": <string>
   , "meaning": <string>
   , "explanation": <string>
-  , "format": <string to define which other meanings have the same structure>
-  , "easiness": <manually determined number>
-  , "level": <A1 - C2>
+  , "audio": <url>
   , "examples" [
       { "cloze": <string with []>
       , "expected": <string to place in []>
@@ -19,6 +18,11 @@ phrases = [
       }
     , ...
     ]
+
+    // DYNAMICS
+  , "format": <string to define which other meanings have the same structure>
+  , "easiness": <manually determined number>
+  , "level": <A1 - C2>
   }
 , { ... }
 ]
