@@ -23,6 +23,7 @@ phrases = [
   , "format": <string to define which other meanings have the same structure>
   , "easiness": <manually determined number>
   , "level": <A1 - C2>
+  , "tags": [ <category string>, ...]
   }
 , { ... }
 ]
