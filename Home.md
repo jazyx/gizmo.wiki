@@ -2,7 +2,7 @@
 
 Concept: idiomatic phrases mean something completely different from their words taken separately. This app shows both the literal meaning and the meaning that native speakers would understand. The strangeness of the literal meaning can act as a memory device for remembering the phrase as a whole.
 
-## Exposition
+## Revalation
 
 A custom-drawn image illustrates the literal interpretation of an idiomatic phrase. Beneath appears the phrase itself, with a button that allows you to hear it spoken. Beneath that, are a number of possible meanings:
 
