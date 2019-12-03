@@ -1,5 +1,3 @@
-# Pages
-
 1. Splash screen  
 2. Game Play  
     * Revelation
@@ -18,7 +16,7 @@
     * Categories (collapsible)
         * Tag
         * Type of phrase
-        * Level
+        * Level  
 4. Achievements  
     * Trophies
     * Daily Streak
