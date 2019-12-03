@@ -3,6 +3,8 @@
 * Daily streak
 * Points table
 * New content every day
+* Timed task
+* Limited choice task
 * Sticker on calendar :)
 
 ## Levels
@@ -32,6 +34,7 @@ Points can be gained for:
 
 Playing every day for a specific period, especially if you master at least 10 new phrases.
 
+
 ## New content (every day)
 
 By definition, you are going to encounter new content as you progress through the game. However, seeing "Today's phrases" or "New content unlocked" can be motivating.
@@ -39,6 +42,17 @@ By definition, you are going to encounter new content as you progress through th
 Today's Phrases can simply be a set from a specific category that the user has not seen yet. This would mean having a FindUnseenPhraseSet() method.
 
 New content available as it is created, like xkcd
+
+## Timed Task | Limited Choice
+
+Limit either the time or the number of answers you can give before the game ends. The choice of phrases could be taken randomly from several sets:
+
+* Well-known
+* In progress
+* Completely new
+
+The aim would be to give the player an average score of 70% — good but not outstanding — to encourage 'em to play again.
+
 
 
 
