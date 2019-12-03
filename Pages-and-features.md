@@ -1,38 +1,46 @@
-* Splash screen
-* List
-    * Search field
-    * Alphabetical
-    * Categories
-    * Chronological
-    * Type
-    * Level
-* Revelation
-* Recognition
-* Recall | Reproduction
-* Revision
-* Achievements
+1. Splash screen
+2. Game Play
+    * Revelation
+    * Recognition
+    * Recall | Reproduction
+    * Revision
+    * Gold List
+3. Find 
+    * Search
+        * Entry field
+        * Filter by tag
+    * Ordered
+        * Alphabetical
+        * Chronological (by creation)
+        * Historical (by encounter)
+    * Categories (collapsible)
+        * Tag
+        * Type of phrase
+        * Level
+4. Achievements
     * Trophies
     * Daily Streak
     * Correct Answer Streak
-* Progress
+5. Progress
     * Total
     * Over time
     * Historical
-* Leaderboard
-* Recommendations from other users
-* How to use as part of a calorie controlled diet
-* Like
-    * Phrase
-    * Picture
-    * Explanation
-    * Example
-* Settings
+6. Community
+    * Leaderboard
+    * Recommendations from other users
+    * Like
+        * Phrase
+        * Picture
+        * Explanation
+        * Example
+    * Contact creators
+7. How to use as part of a calorie controlled diet
+8. Settings
     * Timer Limit
     * Touch Limit
     * Unlimited
-* Goldlist
-* Sticker Calendar
-* Personal Lists
+9. Sticker Calendar
+10. Personal Lists
     * List to practise
     * Learned (Goldlist)
     * Favourites
