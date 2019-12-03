@@ -56,6 +56,7 @@
 
 
 Menu shows:
+
  2. Game Play
  3. Find 
  4. Achievements
