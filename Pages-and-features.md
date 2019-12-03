@@ -1,10 +1,12 @@
-1. Splash screen  
+1. Splash screen
+
 2. Game Play  
     * Revelation
     * Recognition
     * Recall | Reproduction
     * Revision
     * Gold List
+
 3. Find  
     * Search
         * Entry field
@@ -16,15 +18,18 @@
     * Categories (collapsible)
         * Tag
         * Type of phrase
-        * Level  
+        * Level
+
 4. Achievements  
     * Trophies
     * Daily Streak
     * Correct Answer Streak
+
 5. Progress  
     * Total
     * Over time
     * Historical
+
 6. Community  
     * Leaderboard
     * Recommendations from other users
@@ -34,12 +39,15 @@
         * Explanation
         * Example
     * Contact creators
-7. How to use as part of a calorie controlled diet  
+
+7. How to use as part of a calorie controlled diet
+ 
 8. Settings  
     * Timer Limit
     * Touch Limit
     * Unlimited
-9. Sticker Calendar  
+9. Sticker Calendar
+
 10. Personal Lists  
     * List to practise
     * Learned (Goldlist)
