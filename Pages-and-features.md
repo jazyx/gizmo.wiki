@@ -53,3 +53,15 @@
     * List to practise
     * Learned (Goldlist)
     * Favourites
+
+
+Menu shows:
+ 2. Game Play
+ 3. Find 
+ 4. Achievements
+ 5. Progress 
+ 6. Community
+ 7. How to...
+ 8. Settings 
+ 9. Sticker Calendar
+ 10. Personal Lists 
