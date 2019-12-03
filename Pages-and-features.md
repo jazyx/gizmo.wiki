@@ -1,4 +1,5 @@
-1. Splash screen  
+1. Splash screen
+ 
 2. Game Play
     * Revelation
     * Recognition
