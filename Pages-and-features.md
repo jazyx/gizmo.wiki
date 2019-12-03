@@ -1,6 +1,6 @@
 1. Splash screen
 
-2. Game Play  
+2. Game Play
     * Revelation
     * Recognition
     * Recall | Reproduction
@@ -20,7 +20,7 @@
         * Type of phrase
         * Level
 
-4. Achievements  
+4. Achievements
     * Trophies
     * Daily Streak
     * Correct Answer Streak
