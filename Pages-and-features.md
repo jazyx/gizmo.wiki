@@ -39,6 +39,7 @@
         * Explanation
         * Example
     * Contact creators
+    * Hooks for "Habitica"
 
  7. How to use as part of a calorie controlled diet
  
