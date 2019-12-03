@@ -38,5 +38,7 @@ By definition, you are going to encounter new content as you progress through th
 
 Today's Phrases can simply be a set from a specific category that the user has not seen yet. This would mean having a FindUnseenPhraseSet() method.
 
+New content available as it is created, like xkcd
+
 
 
