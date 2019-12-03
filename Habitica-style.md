@@ -1,0 +1,3 @@
+Players team together as in Habitica to encourage themselves to learn every day. Unlike in Habitica, the game can check if you really did learn 10 new phrases. How would the group be penalized? It would be best to be a small group of people who know each other.
+
+Rather than have this specific to the Gizmo game, it could be a modular thing, to which the Gizmo game is attached. Groups could choose to include the Gizmo game, if they want.
