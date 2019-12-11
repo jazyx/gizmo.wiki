@@ -7,6 +7,12 @@
 * Limited choice task
 * Sticker on calendar :)
 
+## Progress
+
+Show progress bar at each level:
+* length indicates how many phrases have been seen
+* colour indicates how many have been correctly answered first time
+
 ## Levels
 
 Each phrase has:  
